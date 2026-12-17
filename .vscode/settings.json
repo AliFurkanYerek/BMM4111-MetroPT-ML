@@ -1,0 +1,27 @@
+{
+  // Projenin kendi Python ortamı (.venv) otomatik seçilsin
+  "python.defaultInterpreterPath": "${workspaceFolder}/.venv/Scripts/python.exe",
+  "python.terminal.activateEnvironment": true,
+  "terminal.integrated.env.windows": { "PYTHONUTF8": "1" },
+
+  // Notebook her zaman proje kökünden çalışsın (data/, figures/, results/ yolları için)
+  "jupyter.notebookFileRoot": "${workspaceFolder}",
+  "notebook.lineNumbers": "on",
+  "notebook.output.scrolling": true,
+  "notebook.outline.showCodeCells": false,
+  "notebook.stickyScroll.enabled": true,
+
+  "files.encoding": "utf8",
+  "files.exclude": {
+    "**/__pycache__": true,
+    "**/.ipynb_checkpoints": true,
+    ".venv": true
+  },
+  "search.exclude": {
+    "data/*.csv": true,
+    ".venv": true
+  },
+  "workbench.editorAssociations": {
+    "*.ipynb": "jupyter-notebook"
+  }
+}

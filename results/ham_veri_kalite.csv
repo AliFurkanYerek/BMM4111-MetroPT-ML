@@ -1,0 +1,15 @@
+olcut,deger
+kayit_sayisi,1516948
+sensor_sayisi,15
+baslangic,2020-02-01 00:00:00
+bitis,2020-09-01 03:59:50
+ornekleme_araligi_medyan_sn,10.0
+eksik_deger,0
+tekrarli_zaman_damgasi,0
+10dk_ustu_bosluk_sayisi,230
+toplam_bosluk_saat,901.3
+negatif_kayit_orani_TP2,0.841
+negatif_kayit_orani_TP3,0.0
+negatif_kayit_orani_H1,0.157
+negatif_kayit_orani_DV_pressure,0.952
+negatif_kayit_orani_Reservoirs,0.0

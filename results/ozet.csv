@@ -1,0 +1,4 @@
+Görev,Ölçüt,Baseline,En iyi model,Sonuç
+Sınıflandırma,Test F1 (arıza),0.0,Karar Ağacı,0.613
+Regresyon,Test RMSE (°C),6.48,Random Forest,2.42
+Kümeleme,Silhouette,-,K-means (k=3),0.512

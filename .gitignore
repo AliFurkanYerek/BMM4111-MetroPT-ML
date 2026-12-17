@@ -1,0 +1,19 @@
+# --- Veri ---
+# Ham veri GitHub'ın 100 MB sınırını aşıyor (kaynak: UCI, bkz. data/README.md)
+data/MetroPT3(AirCompressor).csv
+data/*.zip
+
+# --- Kişisel notlar (depoya girmez) ---
+rapor_notlari/
+
+# --- Python / Jupyter ---
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# --- İşletim sistemi ---
+Thumbs.db
+desktop.ini
+.DS_Store

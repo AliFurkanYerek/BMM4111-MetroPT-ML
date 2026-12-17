@@ -1,0 +1,5 @@
+Model,Seçilen ayar,CV,Eğitim,Test,Yorum
+Baseline,-,0.0,0.0,0.0,Accuracy yüksek ama hiç arıza bulamıyor
+Karar Ağacı,"{'clf__max_depth': 2, 'clf__min_samples_leaf': 1}",0.351,0.649,0.613,"Sığ ağaç (CV seçti); eğitim≈test, aşırı uyum yok"
+Random Forest,"{'clf__max_depth': 4, 'clf__min_samples_leaf': 1}",0.363,0.688,0.606,Recall en yüksek; precision düşük (yanlış alarm)
+ANN (MLP),"{'clf__alpha': 0.01, 'clf__hidden_layer_sizes': (8,)}",0.489,0.694,0.591,CV'de en iyi ama CV oynak; test diğerlerine yakın

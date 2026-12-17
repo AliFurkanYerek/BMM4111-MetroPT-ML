@@ -1,0 +1,3 @@
+Model,Rastgele satır bölmesi (sızıntılı),Gün-gruplu bölme (kullanılan)
+"RF, max_depth=4 (CV'nin seçtiği)",0.683,0.606
+"RF, sınırsız derinlik (ezberlemeye yatkın)",0.959,0.692

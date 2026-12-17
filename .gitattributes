@@ -1,0 +1,9 @@
+# Satır sonlarını depoda normalize et
+* text=auto
+
+# İkili dosyalar
+*.png binary
+
+# GitHub dil istatistiğinde notebook'u Python say; büyük veri dosyasını sayma
+*.ipynb linguist-language=Python
+data/*.csv linguist-vendored

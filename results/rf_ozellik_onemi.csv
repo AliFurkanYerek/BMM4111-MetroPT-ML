@@ -1,0 +1,13 @@
+,onem
+num__H1_mean,0.2
+num__Motor_current_mean,0.165
+num__TP2_mean,0.123
+num__H1_std,0.106
+cat__COMP_1,0.083
+num__DV_pressure_mean,0.063
+cat__MPG_1,0.059
+cat__DV_eletric_1,0.043
+num__TP3_std,0.041
+num__Reservoirs_std,0.03
+num__DV_pressure_std,0.022
+num__TP2_std,0.019
